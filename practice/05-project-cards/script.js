@@ -57,3 +57,30 @@ const projects = [
 ];
 
 // your code
+const template = document.querySelector("#project-card");
+const grid = document.querySelector("#projects");
+projects.forEach((project) => {
+  const card = template.content.cloneNode(true);
+  
+  card.querySelector('.banner').style.backgroundColor = project.color;
+  card.querySelector('.icon').textContent = project.icon;
+  card.querySelector('.highlight').textContent = project.highlight;
+
+  card.querySelector("h3").textContent = project.title;
+  card.querySelector(".description").textContent = project.description;
+  
+  card.querySelector('.demo').href = project.demoUrl;
+  card.querySelector('.code').href = project.codeUrl;
+
+  const tagsContainer = card.querySelector('.tags');
+
+  project.tags.forEach((tag) => {
+    const span = document.createElement('span');
+    span.classList.add('tag');
+    span.textContent = tag;
+    tagsContainer.append(span);
+  });
+
+  grid.append(card);
+
+});
