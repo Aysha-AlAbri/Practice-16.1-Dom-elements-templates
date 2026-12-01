@@ -15,3 +15,15 @@ const courses = [
 ];
 
 // your code
+const grid = document.querySelector("#grid");
+courses.forEach((c) => {
+  const card = document.createElement("div");
+  card.classList.add("card");
+  const h3 = document.createElement("h3");
+  h3.textContent = c.title;
+  const p = document.createElement("p");
+  p.textContent = `${c.lessons} lessons`;
+  card.append(h3, p);
+  grid.append(card);
+});
+
