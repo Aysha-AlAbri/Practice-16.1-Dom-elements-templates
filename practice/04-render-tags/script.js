@@ -15,3 +15,22 @@ const projects = [
 ];
 
 // your code
+const grid = document.querySelector("#grid");
+projects.forEach((p) => {
+  const div = document.createElement("div");
+  div.classList.add("card");
+  const h3 = document.createElement("h3");
+  h3.textContent = p.title;
+  div.append(h3);
+  p.tags.forEach((t) => {
+    const span = document.createElement("span");
+    span.classList.add("tag");
+    span.textContent = t;
+    div.append(span);
+  });
+  const a = document.createElement("a");
+  a.href = p.url;
+  a.textContent = "Open";
+  div.append(a);
+  grid.append(div);
+});
