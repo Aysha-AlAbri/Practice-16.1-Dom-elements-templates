@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="projects">
+      <h2>Projects</h2>
+      <p class="subtitle">A collection of my recent work and learning projects</p>
+      <div id="projects" class="grid"></div>
+    </section>
+  </main>
+  
+  <!-- One project card. The browser does not show it: copy it in script.js. -->
+  <template id="project-card">
+    <div class="card">
+      <div class="banner">
+        <span class="icon"></span>
+      </div>
+      <div class="content">
+        <h3></h3>
+        <p class="description"></p>
+        <div class="tags"></div>
+        <p class="highlight"></p>
+        <div class="links">
+          <a class="code">Code</a>
+          <a class="demo">Live Demo</a>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
